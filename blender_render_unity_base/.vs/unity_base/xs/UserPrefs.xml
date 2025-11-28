@@ -1,0 +1,27 @@
+﻿<Properties StartupConfiguration="{EF3AF57B-70AC-4C4C-FC27-859EF3C6B238}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Editor/SceneMeshExporter.cs">
+    <Files>
+      <File FileName="Assets/Editor/SceneMeshExporter.cs" Line="295" Column="19" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="unity_base" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Editor" expanded="True">
+                <Node name="SceneMeshExporter.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp-Editor PreferredExecutionTarget="d052f8ee-046d-4471-ae56-a67d58db586f" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

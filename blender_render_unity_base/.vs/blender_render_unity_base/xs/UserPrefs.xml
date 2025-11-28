@@ -1,0 +1,35 @@
+﻿<Properties StartupConfiguration="{2A3D0682-F82E-03FC-9D2B-FB7C8A352994}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/Blender.cs">
+    <Files>
+      <File FileName="Assets/Editor/SceneMeshExporter.cs" Line="364" Column="10" />
+      <File FileName="Assets/Scripts/PythonDemo.cs" />
+      <File FileName="Assets/Scripts/RunPython.cs" />
+      <File FileName="Assets/Scripts/ProcessRunner.cs" />
+      <File FileName="Assets/Scripts/Main.cs" Line="34" Column="31" />
+      <File FileName="Assets/Scripts/Blender.cs" Line="102" Column="6" />
+      <File FileName="Assets/Editor/BinarySceneExporter.cs" Line="19" Column="1" />
+      <File FileName="Assets/Scripts/SceneExporter.cs" Line="189" Column="6" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="blender_render_unity_base" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Editor" expanded="True" />
+              <Node name="Scripts" expanded="True">
+                <Node name="Blender.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="62be14c4-8149-4bb8-98aa-13d8c194eaeb" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

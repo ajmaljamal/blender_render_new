@@ -1,0 +1,21 @@
+uvicorn backendrender:app --host 0.0.0.0 --port 8080
+
+PYTHONHOME="/Applications/Blender.app/Contents/Resources/4.5/python" \                         
+PYTHONPATH="/Applications/Blender.app/Contents/Resources/4.5/python/lib/python3.11" \
+/Applications/Blender.app/Contents/MacOS/Blender --background --python blender_render_binary.py -- /Users/ajmaljamal/workspace/mobile_projects/room_planner/blender_render/blender_render_unity_base/Exports/SceneExport/scene.scnbin /Users/ajmaljamal/Desktop/blender_render/output.png --width=512 --height=512
+
+
+
+
+https://44.205.173.93/api/v1/health
+
+sudo systemctl restart backendrender
+
+https://api.thenarlabs.com/api/v1/jobs/612bbe19a82b4774b48ea566260c7a6c
+https://api.thenarlabs.com/api/v1/health
+
+curl -X DELETE "https://api.thenarlabs.com/api/v1/jobs/caec9121e9d546e5aff03b104885c224?force=true"
+
+curl -X DELETE "https://api.thenarlabs.com/api/v1/jobs?force=true"
+
+https://api.thenarlabs.com/api/v1/jobs/1e59614a8eae4855a9aaca2e6ec34823/status

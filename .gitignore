@@ -1,0 +1,11 @@
+blender_render_unity_base/Library/
+blender_render_unity_base/Temp/
+blender_render_unity_base/Oobj/
+blender_render_unity_base/Build/
+blender_render_unity_base/Builds/
+blender_render_unity_base/Assets/AssetStoreTools*
+blender_render_unity_base/Assets/Firebase
+blender_render_unity_base/Exports
+blender_render_unity_base/Assets/models/57-estancia_comedor_obj/room.obj
+build/
+worker/
